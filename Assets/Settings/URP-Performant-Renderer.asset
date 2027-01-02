@@ -15,8 +15,9 @@ MonoBehaviour:
   debugShaders:
     debugReplacementPS: {fileID: 4800000, guid: cf852408f2e174538bcd9b7fda1c5ae7,
       type: 3}
-  m_RendererFeatures: []
-  m_RendererFeatureMap: 
+  m_RendererFeatures:
+  - {fileID: 7037297535351545079}
+  m_RendererFeatureMap: f75c5cbdd280a961
   m_UseNativeRenderPass: 0
   postProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
   shaders:
@@ -50,3 +51,20 @@ MonoBehaviour:
   m_AccurateGbufferNormals: 0
   m_ClusteredRendering: 0
   m_TileSize: 32
+--- !u!114 &7037297535351545079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f49732fabf83b58409b856194dfb73f5, type: 3}
+  m_Name: Pixel Art
+  m_EditorClassIdentifier:
+  m_Active: 1
+  resolveShader: {fileID: 4800000, guid: e3a8a564adccda244aede22c4cd27497, type: 3}
+  lightingShader: {fileID: 4800000, guid: efb490b44db7fd34f8fb96152e14b52f, type: 3}
+  presentShader: {fileID: 4800000, guid: e252de92c0b84284db3d80f9a74c60dd, type: 3}
+  baseColorShader: {fileID: 4800000, guid: a84cf0471b7c447db5a489b2059b8108, type: 3}
